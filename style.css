@@ -1,0 +1,65 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  display: flex;
+  gap: 5px;
+}
+main section {
+  height: 100%;
+  flex-grow: 1;
+  background-size: cover;
+  background-position: center;
+  transition: all 0.8s;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+main section:hover {
+  flex-grow: 2;
+  cursor: pointer cubic-bezier(0.19, 1, 0.22, 1);
+}
+main section:nth-child(1) {
+  background-image: url(UI\ Small\ Daniel.jpg);
+}
+main section:nth-child(2) {
+  background-image: url(UI\ Big\ Daniel.jpeg);
+}
+main section:nth-child(3) {
+  background-image: url(UI\ Gun.jpg);
+}
+main section:nth-child(4) {
+  background-image: url(UI\ Shingen.jpg);
+}
+main section:nth-child(5) {
+  background-image: url(UI\ Shintaro.jpg);
+}
+main bottom {
+  height: 50%;
+  flex-grow: 1;
+  position: absolute;
+  bottom: -50%;
+  display: flex;
+  padding: 50px;
+}
+main h2 {
+  font-size: 50px;
+  font-weight: 800;
+  color: whitesmoke;
+  -webkit-text-stroke: 1.5px black;
+}
+main section:hover bottom {
+  bottom: 0;
+  transition: all 0.8s;
+}/*# sourceMappingURL=style.css.map */
